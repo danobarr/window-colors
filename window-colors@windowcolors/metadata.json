@@ -1,0 +1,7 @@
+{
+    "uuid": "window-colors@windowcolors",
+    "name": "Window Colors",
+    "description": "Assign a color to individual Cinnamon-managed window title bars.",
+    "version": "0.1.0",
+    "cinnamon-version": ["6.6"]
+}
